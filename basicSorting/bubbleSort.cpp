@@ -1,25 +1,29 @@
 #include <iostream>
 #include <vector>
 using namespace std;
-int main()
+void print(vector<int> &arr)
 {
-    vector<int> arr = {4, 3, 5, 2, 1};
-    int n = arr.size();
-    for (int i = 0; i < n; i++)
+    for (int i = 0; i < arr.size(); i++)
     {
         cout << arr[i] << " ";
     }
     cout << endl;
-    for (int i = 1; i < n; i++) // pass k liye loop hai ye
+}
+int main()
+{
+    vector<int> arr = {4, 3, 5, 2, 1};
+    int n = arr.size();
+    print(arr);
+    for (int i = 0; i < (n - 1); i++) // pass k liye loop hai ye
     {
-        for (int j = 0; j < (n - 1); j++)
+        int swaps = 0;
+        for (int j = 0; j < (n - 1 - i); j++)
         {
             if (arr[j] > arr[j + 1])
                 swap(arr[j], arr[j + 1]);
+            swaps++;
         }
+        if(swaps==0)break;
     }
-    for (int i = 0; i < n; i++)
-    {
-        cout << arr[i] << " ";
-    }
+    print(arr);
 }
