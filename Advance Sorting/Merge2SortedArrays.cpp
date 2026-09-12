@@ -3,7 +3,6 @@
 using namespace std;
 void merge(vector<int> &a, vector<int> &b, vector<int> &c)
 {
-
     int i = 0;
     int j = 0;
     int k = 0;
