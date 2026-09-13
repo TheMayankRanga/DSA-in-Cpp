@@ -38,9 +38,8 @@ for(int i = 0 ; i < (n-n/2) ; i++){
 }
 mergesort(a);
 mergesort(b);
+
 merge(a,b,arr);
-
-
 
 }
 int main(){
