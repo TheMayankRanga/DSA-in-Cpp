@@ -12,10 +12,10 @@ public:
     }
     void print(){
     cout<<name<<" "<<type<<" "<<hp<<endl;
-}
+    }
 };
 int main(){
-
+    
 Pokemon p1("pikachu" , "electric" , 500);
 Pokemon p2("charlizard" , "fire" , 800);
 Pokemon p3("mewto" , "Physic" , 1000);
