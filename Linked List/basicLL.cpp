@@ -21,4 +21,9 @@ d.next=&e;
 e.next=NULL;
 //cout<<b.val<<" ";
 cout<<((*a.next).val);
+cout<<endl;
+cout<<(*d.next).val;
+cout<<endl;
+cout<<b.next->val;
+
 }
