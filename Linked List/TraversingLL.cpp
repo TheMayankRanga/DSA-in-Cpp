@@ -8,6 +8,7 @@ public:
     Node(int val)
     {
         this->val = val;
+        next=NULL;
     }
 };
 int main()
@@ -29,6 +30,7 @@ while(temp!=NULL){
     cout<<temp->val<<endl;
     temp = temp->next;
 }
+cout<<NULL;
 
 
 
