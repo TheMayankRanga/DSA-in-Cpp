@@ -16,10 +16,10 @@ myLinkedlist(){
             temp=temp->next;
         }
  }
- void insertAtTail(int n){
-    if(size==0) head = 
-    tail.next=
- }
+//  void insertAtTail(int n){
+//     if(size==0) head = 
+//    // tail.next=
+//  }
 
 
 
@@ -36,9 +36,9 @@ public:
 };
 int main(){
 myLinkedlist list;
-list.insertAtTail(1);
-list.insertAtTail(2);
-list.insertAtTail(3);
-list.insertAtTail(4);
-list.insertAtTail(5);
+// list.insertAtTail(1);
+// list.insertAtTail(2);
+// list.insertAtTail(3);
+// list.insertAtTail(4);
+// list.insertAtTail(5);
 }
